@@ -1,24 +1,44 @@
-<h1 align="center">hi, i am ananya!</h1>
-<h3 align="center">a computer science & entrepreneurship student at the university of washington</h3>
+<div align="center">
 
-- i love working on full stack and ai/ml projects ⌨️ my favorite languages include java, python, html/css/javascript, & sql 💻
+# hi, i'm ananya! 💌
 
-- my team recently won 2nd place in the atlassian main track at dubhacks (largest hackathon in the pnw)!
+### a computer science & entrepreneurship student at the university of washington
 
-  we created spendify, a forge-based jira & rovo extension allowing college students to budget their money
-  & gain insights on their spending **(typescript, react)**
+</div>
 
-- at mit beaver works, my group created snap sound - a personalized spotify playlist generator based on emotions captured through a live webcam or uploaded image 🎵
+---
 
-  we achieved 87% accuracy & presented to 17k+ people **(python, mongodb)**
+- 💻 **i love working on full stack and AI/ML projects**  
+  my favorite languages include **Java, Python, HTML/CSS/JavaScript, & SQL**
 
-- throughout high school, i worked as a coding instructor at iCode and taught classes on python drone programming, unreal engine game dev, 3d printing, data visualization, robotics, & more [🤖](🤖)
+- 🏛️ **current coursework**  
+  linear algebra, the hardware/software interface, and discrete math
 
-- i'm currently taking classes on **linear algebra, the hardware/software interface & discrete math 🏛️**
+- 🏆 **DubHacks 2025**  
+  my team won **2nd place in the Atlassian main track** at the largest hackathon in the PNW🌲  
+  we built **Spendify** — a Forge-based Jira & Rovo extension that helps college students budget smarter and gain insights into their spending  
+  _tech:_ TypeScript, React
 
-- in my free time, i love hiking, reading, and watching 90s sitcoms. i love exploring national parks & recently went skydiving! [🪂](🪂)
+- 🎵 **MIT beaver works**  
+  my group created **SnapSound**, a personalized Spotify playlist generator based on emotions captured through a live webcam or uploaded image  
+  📈 achieved **87% accuracy** and presented to **17,000+ people**  
+  _tech:_ Python, MongoDB  
+  👉 [view our SnapSound presentation](https://www.canva.com/design/DAGMpaU_JqU/AH4NeXwkHHx0Bipb41QjUg/view?utm_content=DAGMpaU_JqU&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h6d7abd83f4)
 
-- feel free to contact me at [apraka@uw.edu](apraka@uw.edu) or connect with me on LinkedIn: **https://www.linkedin.com/in/apraka/ ✉️**
+- 🤖 **teaching experience**  
+  throughout high school, i worked as a coding instructor at **iCode**, teaching Python drone programming, Unreal Engine game dev, 3D printing, data visualization, robotics, and more
 
-<p align="left">
-</p>
+- 🌲 **outside of class**  
+  i love hiking, reading, watching 90s sitcoms, and exploring national parks. i recently went **skydiving**! 🪂
+
+---
+
+<div align="center">
+
+## let’s connect
+
+[Email](mailto:apraka@uw.edu) ·
+[LinkedIn](https://www.linkedin.com/in/apraka/) ·
+[GitHub](https://github.com/b-ananya)
+
+</div>
