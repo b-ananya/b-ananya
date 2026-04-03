@@ -1,6 +1,6 @@
 <div align="center">
 
-# hi, i'm ananya! 💌
+# hi, i'm ananya!
 
 ### a computer science & entrepreneurship student at the university of washington
 
