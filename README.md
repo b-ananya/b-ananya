@@ -12,10 +12,16 @@
   my favorite languages include **Java, Python, HTML/CSS/JavaScript, & SQL**
 
 - 🏛️ **current coursework**  
-  linear algebra, the hardware/software interface, and discrete math
+  deep learning, data structures & parallelism, foundations of computing II ⌨️ <br>
+  relevant past courses: linear algebra, hardware/software interfaces, discrete math, calculus III
+
+- 👓 **currently building: cue**  
+  software that runs on smart glasses and assists users with public speaking in **real time**<br>
+  processes audio & visual inputs (facial expression & eye tracking) to nudge the speaker<br>
+  check out our website here: [speakwithcue.com](speakwithcue.com)
 
 - 🏆 **DubHacks 2025**  
-  my team won **2nd place in the Atlassian main track** at the largest hackathon in the PNW🌲  
+  my team won **2nd place in the Atlassian main track** at the largest hackathon in the PNW🌲<br>
   we built **Spendify** — a Forge-based Jira & Rovo extension that helps college students budget smarter and gain insights into their spending  
   _tech:_ TypeScript, React
 
